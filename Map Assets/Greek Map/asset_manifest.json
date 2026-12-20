@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-13T19:22:36Z",
+  "updated_utc": "2026-12-20T10:19:08Z",
   "greekos_version": "2.3.0-project",
   "maplibre_js": false,
   "maplibre_css": false,
   "offline_database": true,
   "cache_files": 27,
-  "cache_megabytes": 12.9,
+  "cache_megabytes": 13.0,
   "athens_wifi": {
     "ok": true,
     "stations": 81
